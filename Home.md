@@ -6,10 +6,14 @@ The project is used to realise the following goals:
 * to experiment new design of interface.
 * to create a css animation that is inspired a work of Salvador Dali.
 
-### Design of interface or UI/UX:
+## Design of interface or UI/UX:
+
+### Conpect of UI design
 
 ![Conpect of UI design](https://raw.githubusercontent.com/wiki/Dengguning/Dali/images/dali_UI_01.jpg)
 [Dali.wiki](images/dali_UI_01.jpg)
+
+
 
 [Dali.wiki](images/dali_icons.jpg)
 
