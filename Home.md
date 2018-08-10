@@ -11,3 +11,6 @@ The project is used to realise the following goals:
 ![Conpect of UI design](https://raw.githubusercontent.com/wiki/Dengguning/Dali/images/dali_UI_01.jpg)
 [Dali.wiki](images/dali_UI_01.jpg)
 
+[Dali.wiki](images/dali_icons.jpg)
+
+
