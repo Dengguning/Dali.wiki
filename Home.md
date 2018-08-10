@@ -8,5 +8,6 @@ The project is used to realise the following goals:
 
 ### Design of interface or UI/UX:
 
+![Conpect of UI design](https://raw.githubusercontent.com/wiki/Dengguning/Dali/images/dali_UI_01.jpg)
 [Dali.wiki](images/dali_UI_01.jpg)
 
