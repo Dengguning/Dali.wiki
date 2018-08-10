@@ -6,6 +6,10 @@ The project is used to realise the following goals:
 * to experiment new design of interface.
 * to create a css animation that is inspired a work of Salvador Dali.
 
+### The style
+The site is designed minimalism, not only in UI, but also in structure and action. The structure is Flat structure. User clicks once and links to the final goal. 
+
+
 ## Design of interface or UI/UX:
 
 ### Conpect of UI design
