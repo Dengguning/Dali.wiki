@@ -1,4 +1,4 @@
-Welcome to the Project wed Salvador Dali wiki!
+Welcome to the Project web Salvador Dali wiki!
 ## About the project
 
 The project is used to realise the following goals:
